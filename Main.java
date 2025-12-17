@@ -23,7 +23,8 @@ public class Main {
                 a = s.nextDouble();
                 resultado = a;
                 while (true) {
-                    System.out.println("(Digite X para sair) Digite o próximo valor: ");
+                    String texto = String.format("------\n%.2f\n+ ", resultado);
+                    System.out.println(texto);
                     String entrada = s.next();
 
                     if (entrada.equalsIgnoreCase("x")) {
@@ -40,7 +41,8 @@ public class Main {
                 a = s.nextDouble();
                 resultado = a;
                 while (true) {
-                    System.out.println("(Digite X para sair) Digite o próximo valor: ");
+                    String texto = String.format("------\n%.2f\n- ", resultado);
+                    System.out.println(texto);
                     String entrada = s.next();
 
                     if (entrada.equalsIgnoreCase("x")) {
@@ -58,7 +60,8 @@ public class Main {
                 a = s.nextDouble();
                 resultado = a;
                 while (true) {
-                    System.out.println("(Digite X para sair) Digite o próximo valor: ");
+                    String texto = String.format("------\n%.2f\n/ ", resultado);
+                    System.out.println(texto);
                     String entrada = s.next();
 
                     if (entrada.equalsIgnoreCase("x")) {
@@ -76,14 +79,20 @@ public class Main {
                 a = s.nextDouble();
                 resultado = a;
                 while (true) {
-                    System.out.println("(Digite X para sair) Digite o próximo valor: ");
+                    String texto = String.format("------\n%.2f\n* ", resultado);
+                    System.out.println(texto);
                     String entrada = s.next();
 
                     if (entrada.equalsIgnoreCase("x")) {
                         break;
                     }
-
+                    if (b == 0) {
+                        System.out.println("Não é possível dividir por zero");
+                        resultado =0;
+                        break;
+                    }
                     b = Double.parseDouble(entrada);
+
                     resultado = Calculadora.multiplicar(resultado, b);
 
                 }
